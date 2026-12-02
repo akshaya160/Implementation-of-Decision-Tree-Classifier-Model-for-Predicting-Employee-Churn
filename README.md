@@ -50,9 +50,7 @@ plt.show()
 
 ## Output:
  <img width="1300" height="670" alt="image" src="https://github.com/user-attachments/assets/c75c8088-93cd-4ebf-b654-02b198f3f26f" />
-
- ## Result:
-Thus the program to implement the Decision Tree Classifier Model for Predicting Employee Churn is written and verified using python programming.
+ 
 
 
 
